@@ -1,121 +1,74 @@
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/OkamiOps/.github/main/profile/assets/okami-github-cover.png" alt="Okami — AI sovereignty, AppSec and DevSecOps" width="100%" />
-
-<br />
-
 <p align="center">
-  <a href="https://okamiops.com"><b>Website</b></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <b>Public tools</b>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <b>On-premise delivery</b>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <b>São Paulo · Munich</b>
+  <a href="https://okamiops.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OkamiOps/.github/main/profile/assets/okamiops-cover-dark.webp">
+      <img alt="OkamiOps, AI consulting for small and midsize companies. Your team decides. AI does the work." src="https://raw.githubusercontent.com/OkamiOps/.github/main/profile/assets/okamiops-cover.webp" width="100%">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
-  <img alt="AI sovereignty" src="https://img.shields.io/badge/AI%20Sovereignty-7C3AED?style=for-the-badge" />
-  <img alt="Secure delivery" src="https://img.shields.io/badge/Secure%20Delivery-111827?style=for-the-badge" />
-  <img alt="Provider freedom" src="https://img.shields.io/badge/Provider%20Freedom-0F766E?style=for-the-badge" />
+  <a href="https://okamiops.com/"><b>okamiops.com</b></a>
+  &nbsp;·&nbsp; <a href="https://okamiops.com/pt/">Português</a>
+  &nbsp;·&nbsp; <a href="https://okamiops.com/de/">Deutsch</a>
+  &nbsp;·&nbsp; <a href="mailto:hello@okamiops.com">hello@okamiops.com</a>
+  &nbsp;·&nbsp; <a href="https://wa.me/491777221047">WhatsApp</a>
 </p>
 
-<h2>Public tools for AI teams that need control.</h2>
+## AI consulting for small and midsize companies
 
-</div>
+OkamiOps builds AI agents into the systems your company already uses and looks after their security. Scope and price are fixed in writing before the work starts, and the code stays in your repository.
 
----
+We work remotely from Brazil and Germany, in English, German and Portuguese.
 
-## What we build
+| Your situation | Where to start |
+| :--- | :--- |
+| You want to use AI and do not know where to start | [AI assessment](https://okamiops.com/servicos/diagnostico-de-ia/), in 4 to 6 weeks, or [training](https://okamiops.com/servicos/treinamento-de-ia/) for the team |
+| You picked the task and want AI working on it | [AI implementation](https://okamiops.com/servicos/implementacao-de-ia/), [AI agents](https://okamiops.com/servicos/agentes-de-ia/) or [agent teams](https://okamiops.com/servicos/times-de-agentes/) |
+| The AI is live and you want cost and accuracy under control | [Model gateway](https://okamiops.com/servicos/gateway/) and [agent operations](https://okamiops.com/servicos/operacao-de-agentes/) |
+| You need to prove that it is safe | [AI security](https://okamiops.com/servicos/seguranca-de-ia/), [AppSec and DevSecOps](https://okamiops.com/servicos/appsec-devsecops/), [governance and compliance](https://okamiops.com/servicos/governanca-e-compliance/) |
+| Your customers ask an AI assistant before they open your website | [Agent-ready website](https://okamiops.com/servicos/site-pronto-para-agentes/) |
 
-Okami publishes practical tools and delivers on-premise systems for teams building with AI. The work sits where product ideas start meeting operational reality: model choice, security boundaries, delivery gates, cost, observability and ownership.
+[See how a project works, from the first contact to an agent that is live](https://okamiops.com/planos/)
 
-Some projects are open source; others are public work with their own licensing terms. Run what fits your environment, inspect the code and adapt it to the way your team actually works.
+## Three products of our own
 
-> Useful AI. Security built into the architecture. Provider freedom. Evidence before scale.
+All three are live and open for you to try. Each case study tells the problem, the choices we made and what they change in your project.
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>AI systems that stay operable</h3>
-      <p>Local-first tooling, model-aware workflows, usage visibility and explicit operating boundaries.</p>
+    <td width="33%" valign="top">
+      <a href="https://okamiops.com/produtos/cacau/"><img src="https://raw.githubusercontent.com/OkamiOps/.github/main/profile/assets/case-cacau.webp" alt="Sample screen of Cacau: the answer about the meeting cites the minute it was said" width="100%"></a>
+      <p><b><a href="https://okamiops.com/produtos/cacau/">Cacau</a></b><br>Meeting minutes with decisions, tasks and deadlines. No bot joins the call.</p>
     </td>
-    <td width="50%" valign="top">
-      <h3>Secure delivery that leaves evidence</h3>
-      <p>AppSec maturity, CI/CD security checks, scan workbenches and artifacts people can inspect later.</p>
+    <td width="33%" valign="top">
+      <a href="https://okamiops.com/produtos/menko/"><img src="https://raw.githubusercontent.com/OkamiOps/.github/main/profile/assets/case-menko.webp" alt="Sample screen of Menko: the card answers a customer with the text the company wrote" width="100%"></a>
+      <p><b><a href="https://okamiops.com/produtos/menko/">Menko</a></b><br>Digital business card that answers the customer and takes the quote request.</p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://okamiops.com/produtos/okamisign/"><img src="https://raw.githubusercontent.com/OkamiOps/.github/main/profile/assets/case-okamisign.webp" alt="Sample screen of OkamiSign: a lease agreement sent, opened, signed and sealed" width="100%"></a>
+      <p><b><a href="https://okamiops.com/produtos/okamisign/">OkamiSign</a></b><br>E-signature on a phone. The signer needs no account, and the document gets the Brazilian ICP-Brasil seal.</p>
     </td>
   </tr>
 </table>
 
-## Explore the public work
+## Open source
 
-<img src="assets/okami-open-source-map.svg" alt="Okami public work: build and operate AI, secure delivery, and AI operations" width="100%" />
+Tools we maintain, under the MIT license.
 
-### Build and operate AI
+- [**Okami Agent**](https://github.com/OkamiOps/Okami-Agent): a coding agent for the terminal and Telegram that works with the model you choose.
+- [**Okami Monitor**](https://github.com/OkamiOps/Okami-Monitor): one panel for the usage, sessions and logs of several agents.
+- [**OkTally**](https://github.com/OkamiOps/OkTally): how much is left of each AI coding subscription, in the macOS menu bar.
+- [**SecOps Baseline**](https://github.com/OkamiOps/secops-baseline): dependencies, secrets, containers and infrastructure as code checked in the pipeline by one script.
 
-- **[Okami Agent](https://okamiagent.com/)** — A sovereign AI coding agent with provider-aware execution, persistent capabilities and terminal or Telegram operation. [Source](https://github.com/OkamiOps/Okami-Agent)
-- **[OkamiCode](https://code.okamiops.com/)** — A local-first desktop cockpit for native AI coding CLIs, communication, planning, usage intelligence and memory. [Source](https://github.com/OkamiOps/OkamiCode)
+Three more have the code open to read, each one with its own terms: [Okami Sentinel](https://github.com/OkamiOps/okami-sentinel) compares AI security scans, [Okami Maturity](https://github.com/OkamiOps/okami-SAMM) runs an OWASP SAMM assessment and [OkamiCode](https://github.com/OkamiOps/OkamiCode) puts several coding agents in one desktop app.
 
-### Secure delivery
+## Free to read and practice
 
-- **[Okami Sentinel](https://sentinel.okamiops.com/)** — A local-first workbench for running, comparing, reporting and gating OpenAI Codex Security scans. [Source](https://github.com/OkamiOps/okami-sentinel)
-- **[Okami Maturity](https://maturity.okamiops.com/)** — An OWASP SAMM v2 assessment workspace with scorecard, radar, prioritized roadmap and board-ready PDF report. [Source](https://github.com/OkamiOps/okami-SAMM)
-- **[SecOps Baseline](https://okamiops.com/materiais/baseline-secops-ci-cd/)** — A practical CI/CD baseline for SCA, secrets, containers, IaC and auditable evidence. [Source](https://github.com/OkamiOps/secops-baseline)
+- [Insights](https://okamiops.com/insights/): the cost, the risks and the deadlines of AI in numbers, each one with its source.
+- [CI/CD security guide](https://okamiops.com/materiais/baseline-secops-ci-cd/): five checks to put in your pipeline, with the script.
+- Three classes with labs that run in the browser: [agentic AI](https://okamiops.com/mentor/ia-agentica/), [OWASP Top 10 and CWE Top 25](https://okamiops.com/mentor/owasp-top10-cwe/) and [secure coding](https://okamiops.com/mentor/secure-coding-practices/).
 
-### Observe and measure
+## Talk to us
 
-- **[Okami Monitor](https://os.okamiops.com/)** — Mission control for multi-agent AI environments: usage, cost, sessions, logs and external runtimes in one cockpit. [Source](https://github.com/OkamiOps/Okami-Monitor)
-- **[OkTally](https://okamiops.com/produtos/oktally/)** — A macOS menu-bar tool for tracking AI coding subscription quotas before they become a surprise. [Source](https://github.com/OkamiOps/OkTally)
-
-Each repository has its own license, deployment notes and maturity level. Browse the [full public portfolio](https://github.com/OkamiOps?tab=repositories).
-
-## How we ship
-
-<img src="https://raw.githubusercontent.com/OkamiOps/.github/main/profile/assets/okami-delivery-system.png" alt="Okami delivery system: map risk, design architecture, run a controlled proof of concept, gate production and evaluate continuously" width="100%" />
-
-A useful proof of concept uses real inputs and produces numbers: quality, cost, latency, failure cases and a decision to proceed, change shape or stop. Production work adds boundaries, monitoring, rollback and clear ownership.
-
-<details>
-  <summary><b>What “provider freedom” means here</b></summary>
-  <br />
-  We design for explicit model routing, fallback behavior and evaluation across commercial APIs, open-source models and self-hosted deployments. The point is not to promise zero lock-in; it is to keep the decision visible and reversible.
-</details>
-
-## Technical posture
-
-<img src="https://raw.githubusercontent.com/OkamiOps/.github/main/profile/assets/okami-technical-posture.png" alt="Okami technical posture: business problem, risk boundaries, AI architecture, secure workflow, evaluation gates, production operations and evidence loop" width="100%" />
-
-```yaml
-okami:
-  architecture: "multi-LLM, provider-aware"
-  delivery: "risk map → controlled PoC → production gates"
-  security: "AppSec + DevSecOps"
-  evidence: "logs, tests, evals, runbooks, rollback"
-  regions: ["São Paulo", "Munich"]
-```
-
-## Standards and frameworks we work with
-
-<p>
-  <code>LGPD</code>
-  <code>GDPR</code>
-  <code>ISO 27001</code>
-  <code>OWASP SAMM</code>
-  <code>OWASP ASVS</code>
-  <code>NIST</code>
-  <code>PCI-DSS</code>
-</p>
-
-## Principles
-
-1. **Useful technology beats hype.** If it does not survive real inputs, it is decoration.
-2. **Security belongs in the architecture.** It is not a panic meeting two days before launch.
-3. **Compliance should produce evidence.** A control that nobody can inspect does not help much.
-4. **Cost must be visible before scale.** AI without cost visibility turns into a billing surprise.
-5. **The system must remain understandable.** Teams should know how it works after the first launch.
-
----
-
-<div align="center">
-  <sub>Okami — AI sovereignty, secure delivery and provider freedom for teams that need control, not theater.</sub>
-</div>
+Tell us what takes up your team's time: [hello@okamiops.com](mailto:hello@okamiops.com) or [WhatsApp](https://wa.me/491777221047). A technical reply arrives within 24 hours on weekdays.
